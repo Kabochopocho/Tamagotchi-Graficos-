@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://c01qsancckp0v"]
+
+[ext_resource type="Script" uid="uid://b1aenh7l0xyf5" path="res://Scripts/personalizacion.gd" id="1_a75y1"]
+[ext_resource type="Texture2D" uid="uid://bg7jo5b6kdrw1" path="res://Asets/Tamagotchi/Tamagotchi/Home.png" id="1_mhf1j"]
+[ext_resource type="PackedScene" uid="uid://bra6cpo06vvmv" path="res://Scenes/huevo.tscn" id="3_3gnl8"]
+
+[node name="Node2D" type="Node2D" unique_id=1118335018]
+script = ExtResource("1_a75y1")
+
+[node name="Home" type="Sprite2D" parent="." unique_id=830505570]
+position = Vector2(672.9103, 372.00006)
+scale = Vector2(0.6054131, 0.8495261)
+texture = ExtResource("1_mhf1j")
+
+[node name="cara 1" type="Button" parent="." unique_id=1884163270]
+offset_left = 79.0
+offset_top = 101.0
+offset_right = 364.0
+offset_bottom = 203.0
+text = "Cara 1"
+
+[node name="cara 2" type="Button" parent="." unique_id=1346938471]
+offset_left = 529.0
+offset_top = 103.0
+offset_right = 814.0
+offset_bottom = 205.0
+text = "Cara 2"
+
+[node name="cara 3" type="Button" parent="." unique_id=1298806972]
+offset_left = 975.0
+offset_top = 103.0
+offset_right = 1260.0
+offset_bottom = 205.0
+text = "Cara 3"
+
+[node name="Enviar" type="Button" parent="." unique_id=180850201]
+offset_left = 944.0
+offset_top = 963.0
+offset_right = 1080.0
+offset_bottom = 1056.0
+text = "Enviar"
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=1932110598]
+offset_left = 425.0
+offset_top = 960.0
+offset_right = 927.0
+offset_bottom = 1061.0
+placeholder_text = "Nombre"
+
+[node name="Node2D" parent="." unique_id=874592851 instance=ExtResource("3_3gnl8")]
+position = Vector2(708, 597)
+scale = Vector2(0.69604915, 0.72799104)
+
+[connection signal="pressed" from="cara 1" to="." method="_on_cara_1_pressed"]
+[connection signal="pressed" from="cara 1" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="cara 2" to="." method="_on_cara_2_pressed"]
+[connection signal="pressed" from="cara 2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="cara 3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="cara 3" to="." method="_on_cara_3_pressed"]
+[connection signal="pressed" from="Enviar" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="Enviar" to="." method="_on_enviar_pressed"]

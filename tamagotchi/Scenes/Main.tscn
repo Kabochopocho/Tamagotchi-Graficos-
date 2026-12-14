@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://d2c1ho23iqamd"]
+
+[ext_resource type="Script" uid="uid://bw040axox03xg" path="res://Scenes/main.gd" id="1_jw32o"]
+[ext_resource type="Texture2D" uid="uid://bg7jo5b6kdrw1" path="res://Asets/Tamagotchi/Tamagotchi/Home.png" id="2_rgh2o"]
+[ext_resource type="PackedScene" uid="uid://bra6cpo06vvmv" path="res://Scenes/huevo.tscn" id="3_pbw6q"]
+[ext_resource type="Texture2D" uid="uid://mfc0p8wbnb4n" path="res://Asets/Tamagotchi/Tamagotchi/Energy.png" id="3_v1gob"]
+[ext_resource type="Texture2D" uid="uid://c63v41oklqto2" path="res://Asets/Tamagotchi/Tamagotchi/Food.png" id="4_jw32o"]
+[ext_resource type="Texture2D" uid="uid://djbqim5pdgqi8" path="res://Asets/Tamagotchi/Tamagotchi/Money.png" id="5_50glp"]
+[ext_resource type="Texture2D" uid="uid://clwjd5g67wxa8" path="res://Asets/Tamagotchi/Tamagotchi/Happyness.png" id="6_vy5pj"]
+
+[node name="Node2D" type="Node2D" unique_id=1118335018]
+script = ExtResource("1_jw32o")
+
+[node name="Home" type="Sprite2D" parent="." unique_id=830505570]
+position = Vector2(672.9103, 372.00006)
+scale = Vector2(0.6054131, 0.8495261)
+texture = ExtResource("2_rgh2o")
+
+[node name="Node2D" parent="." unique_id=874592851 instance=ExtResource("3_pbw6q")]
+position = Vector2(708, 597)
+scale = Vector2(0.69604915, 0.72799104)
+
+[node name="Energy" type="Sprite2D" parent="." unique_id=1278777822]
+position = Vector2(363, 337)
+scale = Vector2(0.249, 0.21)
+texture = ExtResource("3_v1gob")
+
+[node name="Food" type="Sprite2D" parent="." unique_id=524135212]
+position = Vector2(1076.0001, 331.00003)
+scale = Vector2(0.203, 0.21)
+texture = ExtResource("4_jw32o")
+
+[node name="Money" type="Sprite2D" parent="." unique_id=1196272127]
+position = Vector2(110, 91.99997)
+scale = Vector2(0.236, 0.217)
+texture = ExtResource("5_50glp")
+
+[node name="Happyness" type="Sprite2D" parent="." unique_id=1940429423]
+position = Vector2(708, 168.00002)
+scale = Vector2(0.206, 0.208)
+texture = ExtResource("6_vy5pj")
+
+[node name="dinero_Label" type="Label" parent="." unique_id=705742337]
+offset_left = 226.0
+offset_top = 50.0
+offset_right = 299.0
+offset_bottom = 127.0
+theme_override_colors/font_shadow_color = Color(0.11106433, 0.696875, 0.07746361, 0)
+theme_override_constants/outline_size = 28
+theme_override_font_sizes/font_size = 56
+text = "10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="energy_label" type="Label" parent="." unique_id=1729275626]
+offset_left = 201.0
+offset_top = 295.0
+offset_right = 274.0
+offset_bottom = 372.0
+theme_override_colors/font_shadow_color = Color(0.11106433, 0.696875, 0.07746361, 0)
+theme_override_constants/outline_size = 28
+theme_override_font_sizes/font_size = 56
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="food_Label" type="Label" parent="." unique_id=1792193404]
+offset_left = 1178.0
+offset_top = 295.0
+offset_right = 1251.0
+offset_bottom = 372.0
+theme_override_colors/font_shadow_color = Color(0.11106433, 0.696875, 0.07746361, 0)
+theme_override_constants/outline_size = 28
+theme_override_font_sizes/font_size = 56
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="happy_Label" type="Label" parent="." unique_id=977495678]
+offset_left = 673.0
+offset_right = 746.0
+offset_bottom = 77.0
+theme_override_colors/font_shadow_color = Color(0.11106433, 0.696875, 0.07746361, 0)
+theme_override_constants/outline_size = 28
+theme_override_font_sizes/font_size = 56
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Dormir" type="Button" parent="." unique_id=650333461]
+offset_left = 1070.0
+offset_top = 947.0
+offset_right = 1293.0
+offset_bottom = 1024.0
+text = "Dormir"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=925112201]
+visible = false
+offset_left = -8.0
+offset_right = 1354.0
+offset_bottom = 1089.0
+color = Color(0.012617188, 0.012617188, 0.012617188, 0.6862745)
+
+[node name="NAME_Label2" type="Label" parent="." unique_id=212580798]
+offset_left = 1116.0
+offset_right = 1189.0
+offset_bottom = 77.0
+theme_override_colors/font_shadow_color = Color(0.11106433, 0.696875, 0.07746361, 0)
+theme_override_constants/outline_size = 28
+theme_override_font_sizes/font_size = 56
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[connection signal="pressed" from="Dormir" to="." method="_on_dormir_pressed"]
